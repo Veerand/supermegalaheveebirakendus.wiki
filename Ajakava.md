@@ -1,8 +1,8 @@
-**1. etapp(1n) 15.02**
-1) Rakenduse koodirepositooriumi üles seadmine (tähtajaline, 1. etapp)
-2) Prototüüp (tähtajaline, 1. etapp)
-3) Projektiplaan (tähtajaline, 2. etapp)
-4) Rakenduse ülesseadmine testkeskkonda (tähtajaline, 2. etapp)
+**1. etapp(1n) 15.02**  
+1) Rakenduse koodirepositooriumi üles seadmine (tähtajaline, 1. etapp)  
+2) Prototüüp (tähtajaline, 1. etapp)  
+3) Projektiplaan (tähtajaline, 2. etapp)  
+4) Rakenduse ülesseadmine testkeskkonda (tähtajaline, 2. etapp)  
 
 **2. etapp(2n) 01.03**
 1)Prototüübi järgi HTML/CSS lehe tegemine
