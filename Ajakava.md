@@ -1,3 +1,5 @@
+Projekti ajakava kokkuvõetuna. Kõik asub ka Githubi issues'i all.
+
 **1. etapp(1n) 15.02**  
 1) Rakenduse koodirepositooriumi üles seadmine (tähtajaline, 1. etapp)  
 2) Prototüüp (tähtajaline, 1. etapp)  
