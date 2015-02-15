@@ -1,10 +1,10 @@
 # Poliitilise soovituslehe meeskond:
 
-* Siim Neljandik
+* Siim Neljandik - Projekti haldaja, arendaja
 
-* Andre Peedosaar
+* Andre Peedosaar - arendaja
 
-* Iris Merilo
+* Iris Merilo - PHP sensei, arendaja
 
 2015, Tartu
 
